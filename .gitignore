@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Never commit exports from the tenant: they contain names, IP addresses and locations
+*SignIns*.csv
+*AuditLogs*.csv
+*review*.csv
+chimera_users_template_order.csv
+
+# Office temp files
+~$*
