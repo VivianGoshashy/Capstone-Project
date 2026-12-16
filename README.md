@@ -61,7 +61,7 @@ Every office also has its own dynamic group (SG-Office-NewYork, SG-Office-London
 ## Read the story
 
 - **Phase 1, the network:** [The Great Postal Service of Wall Street](https://medium.com/@viviangoshashy/the-great-postal-service-of-wall-street-building-project-chimera-phase-1-09a7b23387a4)
-- **Phase 2, the identity layer:** [The Keys to Wall Street](#) <!-- add Medium link after publishing -->
+- **Phase 2, the identity layer:** [The Keys to Wall Street](https://medium.com/@viviangoshashy/the-keys-to-wall-street-building-the-identity-layer-for-project-chimera-phase-2-4e0dd0f7dc61)
 
 ---
 
@@ -73,6 +73,8 @@ Every office also has its own dynamic group (SG-Office-NewYork, SG-Office-London
 | Hybrid identity | On-premises Active Directory connected with Entra Cloud Sync |
 | Single sign-on | Enterprise apps with SAML |
 
+> The P2 trial has ended. The tenant is dormant on Entra ID Free with Security Defaults turned on. All screenshots and the report were captured before the trial expired.
+> 
 A cryptography track (classical and post-quantum algorithms, crypto-agility) is a possible future extension and is not part of the current work.
 
 ---
